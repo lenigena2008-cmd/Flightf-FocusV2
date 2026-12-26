@@ -1,0 +1,2 @@
+-keep class com.focusflight.app.data.** { *; }
+-dontwarn kotlin.**
